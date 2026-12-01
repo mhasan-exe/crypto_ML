@@ -13,7 +13,6 @@ for i in range(stop_val):
     if i % 20 == 0:    
         print(a)
         time.sleep(0.02)
-        color = "\033[1;32;40m"
 print("the golden ratio at this point is: ")
 time.sleep(1)
 print(Decimal(b)/Decimal(a))
